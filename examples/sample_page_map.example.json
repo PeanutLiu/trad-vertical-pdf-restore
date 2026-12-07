@@ -1,0 +1,11 @@
+{
+  "pdf_page": 5,
+  "page_type": "diagram_or_map",
+  "subtype": "map",
+  "source_language": "zh-Hant",
+  "title": "附圖一 郡境山川輿圖",
+  "caption": "原書為橫向插圖順裝，簡體閱讀版自動順時針旋轉九十度並切為獨立 A4 橫向頁",
+  "orig_crop_bbox": [0.06, 0.06, 0.94, 0.94],
+  "rotate_for_reading": 90,
+  "extracted_text": "附圖一 郡境山川輿圖 東關 北嶺 官道 瞭望所 比例尺十萬分之一"
+}

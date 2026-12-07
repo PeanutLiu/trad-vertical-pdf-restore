@@ -1,0 +1,32 @@
+{
+  "pdf_page": 4,
+  "page_type": "vertical_single",
+  "source_language": "zh-Hant",
+  "page_number_label": "二",
+  "columns_count": 14,
+  "blocks": [
+    {
+      "kind": "html_table",
+      "table_number": "附表一",
+      "table_title": "郡縣里程及瞭望所一覽表",
+      "thead_rows": [
+        [
+          {"text": "地區", "rowspan": 2, "colspan": 1},
+          {"text": "里程與設施統計", "rowspan": 1, "colspan": 2}
+        ],
+        [
+          {"text": "官道里程（里）", "rowspan": 1, "colspan": 1},
+          {"text": "瞭望哨所數", "rowspan": 1, "colspan": 1}
+        ]
+      ],
+      "tbody_rows": [
+        [{"text": "東關"}, {"text": "45"}, {"text": "3"}],
+        [{"text": "北嶺"}, {"text": "62"}, {"text": "5"}]
+      ],
+      "tfoot_rows": [
+        [{"text": "合計"}, {"text": "107"}, {"text": "8"}]
+      ],
+      "table_notes": "註：本表數據為通用排版結構示範，係虛構示例。"
+    }
+  ]
+}

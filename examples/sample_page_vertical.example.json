@@ -1,0 +1,34 @@
+{
+  "pdf_page": 3,
+  "page_type": "vertical_single",
+  "source_language": "zh-Hant",
+  "page_number_label": "一",
+  "running_header": "山海輿圖考略 卷一",
+  "columns_count": 14,
+  "blocks": [
+    {
+      "kind": "chapter_title",
+      "level": 1,
+      "text": "第一章 山川形勢考"
+    },
+    {
+      "kind": "section_title",
+      "level": 2,
+      "text": "第一節 關隘瞭望哨所與道路"
+    },
+    {
+      "kind": "paragraph",
+      "indent_chars": 2,
+      "text": "郡境崇山峻嶺，歷代均於要隘設置瞭望哨與烽臺，祇須登高遠眺，即可辨明谷口動向，藉以防範傾覆之患。"
+    },
+    {
+      "kind": "paragraph",
+      "indent_chars": 2,
+      "text": "乾隆年間重修石道，沈著籌劃，反覆勘察，其功績顯著；凡舊存砲臺與關隘遺址，皆詳細載錄於本篇。"
+    },
+    {
+      "kind": "signature",
+      "text": "丙戌仲秋校記"
+    }
+  ]
+}

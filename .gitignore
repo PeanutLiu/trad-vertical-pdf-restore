@@ -1,0 +1,35 @@
+# Python & system caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Working & output artifacts (never commit user books or intermediate scans)
+work/
+work_*/
+output/
+out/
+pages_raw/
+cropped_cache/
+zoom_check/
+compare/
+review_r2_sheets/
+json/
+.chunks_*/
+.chrome_*/
+manifest.json
+audit_round1_report.json
+verify_report.json
+gdrive_upload_report.json
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+GEMINI_TASK.md
